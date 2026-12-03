@@ -23,6 +23,15 @@
       ],
       "versions": [
         {
+          "version": "1.2.0",
+          "buildVersion": "21.33.6",
+          "date": "2026-12-02T17:35:52Z",
+          "localizedDescription": "YTKACE 1.2.0 on YouTube 21.33.6.\n\nby @itzzace0\n\nWhat's new:\n\u2022 Fullscreen bar editor: reorder buttons and move them into or out of \u22ef, with Quality and Speed showing their current values\n\u2022 Report, Remix and Thanks can be hidden from the fullscreen \u22ef menu\n\u2022 Added Fix AirPlay on Roku\n\u2022 Added Disable Ambient Mode\n\u2022 Added Stop Feed Previews\n\u2022 Added Show End Time\n\u2022 Added Hide Tab Dots\n\u2022 Added Hide Voice Search\n\u2022 Added Disable Lock Screen Scrubbing\n\u2022 Added Keep Posts on Channels\n\u2022 Added Hold Search to Open Link (hold the search button to open a copied YouTube link)\n\u2022 Added a Whole Video Limit for Swipe Range\n\u2022 Added Auto Fullscreen Only When Open for the iPhone Duo\n\u2022 Reworked the iPhone Duo Laptop Layout\n\u2022 Backups can now be settings only\n\u2022 Messages and Search can now be hidden in the Shorts top bar too\n\nFixed:\n\u2022 Home feed jumping back to the top with Normal Home Layout\n\u2022 Tab bar stuck on Home after swiping out of a Short\n\u2022 Remove Suggested Videos hiding the whole watch page\n\u2022 Remove Comments leaving an empty gap\n\u2022 Settings gear missing in some languages\n\u2022 Liquid Glass tab bar turning white and shrinking on Shorts opened outside the Shorts tab\n\u2022 Dislikes missing next to likes on newer videos\n\u2022 Short descriptions showing another video's dislike count\n\u2022 Lock screen skip buttons showing while playing downloads\n\nYouTube 21.47.6 requires iOS 17, so there are two IPAs:\n\u2022 `YTKACE_1.2.0_YouTube_21.47.6.ipa` for iOS 17 and newer\n\u2022 `YTKACE_1.2.0_YouTube_iOS16_21.33.6.ipa` for iOS 16",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.0/YTKACE_1.2.0_YouTube_iOS16_21.33.6.ipa",
+          "size": 134658199,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.1.9",
           "buildVersion": "21.33.6",
           "date": "2026-11-22T23:14:34Z",
@@ -102,26 +111,17 @@
           "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.0/YTKACE_1.1.0_YouTube_iOS16_21.33.6.ipa",
           "size": 133873262,
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "1.0.1",
-          "buildVersion": "21.33.6",
-          "date": "2026-09-21T19:47:04Z",
-          "localizedDescription": "YTKACE 1.0.1 on YouTube 21.33.6.\n\nby @itzzace0\n\nWhat's new:\n\u2022 Updated to YouTube 21.38.2\n\u2022 Download subtitles with your videos\n\u2022 Transcript button to copy or share a video's captions\n\u2022 Added toggle to Open videos paused instead of playing right away\n\u2022 Search bar in YTKACE settings\n\nFixed:\n\u2022 Crash on iOS 15\n\u2022 Prevent Open in Shorts doing nothing\n\u2022 Stop Autoplay doing nothing\n\u2022 Queue not appearing until the video was reopened\n\u2022 Captions turning off after Playback Fix recovers a video\n\nYouTube 21.38.2 requires iOS 17, so there are two IPAs:\n\u2022 `YTKACE_1.0.1_YouTube_21.38.2.ipa` for iOS 17 and newer\n\u2022 `YTKACE_1.0.1_YouTube_iOS16_21.33.6.ipa` for iOS 16",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.0.1/YTKACE_1.0.1_YouTube_iOS16_21.33.6.ipa",
-          "size": 133706497,
-          "minOSVersion": "16.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.1.9",
-      "versionDate": "2026-11-22T23:14:34Z",
-      "versionDescription": "YTKACE 1.1.9 on YouTube 21.33.6.\n\nby @itzzace0\n\nWhat's new:\n\u2022 Updated to YouTube 21.47.6\n\u2022 Action bar editor: reorder buttons and move \u22ef items into the bar\n\u2022 Added Remove AI Summaries\n\u2022 Added Avoid Notch Cutoff\n\u2022 Added an option to disable PiP from the miniplayer\n\u2022 Added a fullscreen orientation option, and vertical videos stay in portrait\n\u2022 Added the Open in YTKACE Safari extension\n\u2022 Remove Products now also hides product rows and cards in feeds, search and the iPad sidebar\n\u2022 Backups moved to their own page with last backup and size details\n\u2022 Swipe to Seek shows the preview frame and a bigger scrubber\n\nFixed:\n\u2022 Launch hang and crash with Remove Filter Chips on the new Home tabs layout\n\u2022 Products panel opening on its own\n\u2022 PiP falling back for free accounts outside the US\n\u2022 Dislike count on iPhone when Dislike is in the \u22ef menu\n\u2022 Hold speed pill in right-to-left languages and at 2x\n\u2022 Blank search with Shorts hidden\n\u2022 Messages button showing on some tabs\n\u2022 HLS playback fix not fully applying on newer YouTube versions\n\nYouTube 21.47.6 requires iOS 17, so there are two IPAs:\n\u2022 `YTKACE_1.1.9_YouTube_21.47.6.ipa` for iOS 17 and newer\n\u2022 `YTKACE_1.1.9_YouTube_iOS16_21.33.6.ipa` for iOS 16",
-      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.9/YTKACE_1.1.9_YouTube_iOS16_21.33.6.ipa",
-      "size": 134551640
+      "version": "1.2.0",
+      "versionDate": "2026-12-02T17:35:52Z",
+      "versionDescription": "YTKACE 1.2.0 on YouTube 21.33.6.\n\nby @itzzace0\n\nWhat's new:\n\u2022 Fullscreen bar editor: reorder buttons and move them into or out of \u22ef, with Quality and Speed showing their current values\n\u2022 Report, Remix and Thanks can be hidden from the fullscreen \u22ef menu\n\u2022 Added Fix AirPlay on Roku\n\u2022 Added Disable Ambient Mode\n\u2022 Added Stop Feed Previews\n\u2022 Added Show End Time\n\u2022 Added Hide Tab Dots\n\u2022 Added Hide Voice Search\n\u2022 Added Disable Lock Screen Scrubbing\n\u2022 Added Keep Posts on Channels\n\u2022 Added Hold Search to Open Link (hold the search button to open a copied YouTube link)\n\u2022 Added a Whole Video Limit for Swipe Range\n\u2022 Added Auto Fullscreen Only When Open for the iPhone Duo\n\u2022 Reworked the iPhone Duo Laptop Layout\n\u2022 Backups can now be settings only\n\u2022 Messages and Search can now be hidden in the Shorts top bar too\n\nFixed:\n\u2022 Home feed jumping back to the top with Normal Home Layout\n\u2022 Tab bar stuck on Home after swiping out of a Short\n\u2022 Remove Suggested Videos hiding the whole watch page\n\u2022 Remove Comments leaving an empty gap\n\u2022 Settings gear missing in some languages\n\u2022 Liquid Glass tab bar turning white and shrinking on Shorts opened outside the Shorts tab\n\u2022 Dislikes missing next to likes on newer videos\n\u2022 Short descriptions showing another video's dislike count\n\u2022 Lock screen skip buttons showing while playing downloads\n\nYouTube 21.47.6 requires iOS 17, so there are two IPAs:\n\u2022 `YTKACE_1.2.0_YouTube_21.47.6.ipa` for iOS 17 and newer\n\u2022 `YTKACE_1.2.0_YouTube_iOS16_21.33.6.ipa` for iOS 16",
+      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.2.0/YTKACE_1.2.0_YouTube_iOS16_21.33.6.ipa",
+      "size": 134658199
     }
   ],
   "news": []
