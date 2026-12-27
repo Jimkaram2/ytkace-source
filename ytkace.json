@@ -23,6 +23,15 @@
       ],
       "versions": [
         {
+          "version": "1.3.2",
+          "buildVersion": "21.51.1",
+          "date": "2026-12-27T21:40:24Z",
+          "localizedDescription": "YTKACE 1.3.2 on YouTube 21.51.1.\n\nWhat's new:\n\u2022 Queue while casting: Play next and Play last go to the TV's queue, and the app reconnects to the TV when you reopen it (Local Queue is now called Queue)\n\u2022 Audio Quality for downloads: Ask, Best, Medium or Low\n\u2022 Audio Track: original audio or a language you choose, and Skip Auto-Dubs\n\u2022 Top Bar Buttons glass: Off, Grouped or Individual\n\u2022 Swipe Speed Step: change the hold speed by 0.25x or 0.5x per step\n\u2022 Private Lookups for SponsorBlock\n\u2022 Remove Membership Card under videos\n\u2022 Hide Download in Fullscreen for Shorts\n\u2022 Choose what goes in the action bar's \u22ef menu and rename its buttons\n\u2022 Playlist downloads retry pages and videos that fail\n\nFixed:\n\u2022 Videos stopping with an error on TV Streams\n\u2022 Loop turning itself off when a new video opens\n\u2022 Lock screen player and Dynamic Island not opening the app when sideloaded\n\u2022 Shorts auto-scroll skipping Shorts\n\u2022 YouTube's top player buttons not working next to YTKACE's\n\u2022 Glass tab bar showing too big and too high\n\u2022 Tab bar staying dark after leaving a Short\n\u2022 DeArrow titles showing in the wrong place\n\u2022 Gray rows in Watch Later with OLED\n\u2022 Community posts with vertical videos removed by Remove Shorts\n\u2022 Default speed not always applied\n\u2022 Captions turning on when a video opens with Always Off\n\u2022 Doubled PiP captions and the Audio Track list on iPad\n\u2022 Captions, dubs and SponsorBlock in YTKACE's own PiP player\n\u2022 Save opening the wrong menu, and the action bar order on iPad\n\u2022 Account rows in Glass Menus, glass sheets in landscape, and settings buttons cut off at the top\n\u2022 Right-to-left fixes in the player, menus and button editor\n\u2022 iPhone Duo: Subscriptions dropping to one column after rotating\n\u2022 Missing translations in the backup menu, Ambient Mode and AirPlay captions\n\nYouTube 21.51.1 requires iOS 17, so there are two IPAs:\n\u2022 `YTKACE_1.3.2_YouTube_21.51.1.ipa` for iOS 17 and newer\n\u2022 `YTKACE_1.3.2_YouTube_iOS16_21.33.6.ipa` for iOS 16",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
+          "size": 147025223,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.3.1",
           "buildVersion": "21.51.1",
           "date": "2026-12-22T18:51:28Z",
@@ -102,26 +111,17 @@
           "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.5/YTKACE_1.1.5_YouTube_21.44.4.ipa",
           "size": 139496330,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.1.4",
-          "buildVersion": "21.42.4",
-          "date": "2026-10-25T17:33:06Z",
-          "localizedDescription": "YTKACE 1.1.4 on YouTube 21.42.4.\n\nby @itzzace0\n\nWhat's new:\n\u2022 Updated to YouTube 21.42.4\n\u2022 Added a SponsorBlock button to the player to whitelist channels, vote on segments and submit new ones\n\u2022 Added Report AI Channels to report channels to AiSList from the \u22ef menu\n\u2022 Added Clean Copied Links to remove tracking like si= from links you copy or share\n\u2022 Added options to remove items from the \u22ef menu\n\u2022 Added Tab Bar options for Liquid Glass: Default, YTKACE, YouTube or Off\n\u2022 Added Keep Shorts in Home, Search and on Channels\n\nFixed:\n\u2022 Remove Previous/Next not working in playlists\n\u2022 Blank space left when fullscreen actions are hidden\n\u2022 Remove Mixes missing some mixes\n\nYouTube 21.42.4 requires iOS 17, so there are two IPAs:\n\u2022 `YTKACE_1.1.4_YouTube_21.42.4.ipa` for iOS 17 and newer\n\u2022 `YTKACE_1.1.4_YouTube_iOS16_21.33.6.ipa` for iOS 16",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.1.4/YTKACE_1.1.4_YouTube_21.42.4.ipa",
-          "size": 138006169,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.3.1",
-      "versionDate": "2026-12-22T18:51:28Z",
-      "versionDescription": "YTKACE 1.3.1 on YouTube 21.51.1.\n\nWhat's new:\n\u2022 PiP captions now use your caption style from iOS Settings > Accessibility > Subtitles & Captioning (color, font, size, background, drop shadow)\n\nFixed:\n\u2022 Crash opening menus with Glass Menus\n\u2022 Tab bar staying on screen in fullscreen and on the watch page\n\u2022 Tab bar sinking lower or jumping up the screen\n\u2022 Highlighted tab jumping to another tab on launch\n\u2022 Glass tab bar too wide on iPad\n\u2022 Added tabs showing white icons in light mode with Hide Tab Labels\n\u2022 Tab bar settings missing from settings search\n\u2022 Loop not turning off from YouTube's own Loop switch, and the \u22ef menu showing Loop as On after turning it off\n\u2022 Glass Menus: white box flashing before the menu, the Quality and More menus opening slowly, value text colors in light mode, Captions not grayed out when a video has none, and the Lock screen row's font\n\u2022 Glass Menus in Hebrew and Arabic: values cut off, text on the wrong side, chevrons pointing the wrong way, the fullscreen menu on iPhone laid out left to right, and icons on the wrong side when YouTube shows the app left to right\n\u2022 Channel page \u22ef menu hiding the search and \u22ef buttons when it closes\n\u2022 iPhone Duo: the overflow tabs menu, YouTube's side column, and the system Duo tab bar\n\nYouTube 21.51.1 requires iOS 17, so there are two IPAs:\n\u2022 `YTKACE_1.3.1_YouTube_21.51.1.ipa` for iOS 17 and newer\n\u2022 `YTKACE_1.3.1_YouTube_iOS16_21.33.6.ipa` for iOS 16",
-      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
-      "size": 146940564
+      "version": "1.3.2",
+      "versionDate": "2026-12-27T21:40:24Z",
+      "versionDescription": "YTKACE 1.3.2 on YouTube 21.51.1.\n\nWhat's new:\n\u2022 Queue while casting: Play next and Play last go to the TV's queue, and the app reconnects to the TV when you reopen it (Local Queue is now called Queue)\n\u2022 Audio Quality for downloads: Ask, Best, Medium or Low\n\u2022 Audio Track: original audio or a language you choose, and Skip Auto-Dubs\n\u2022 Top Bar Buttons glass: Off, Grouped or Individual\n\u2022 Swipe Speed Step: change the hold speed by 0.25x or 0.5x per step\n\u2022 Private Lookups for SponsorBlock\n\u2022 Remove Membership Card under videos\n\u2022 Hide Download in Fullscreen for Shorts\n\u2022 Choose what goes in the action bar's \u22ef menu and rename its buttons\n\u2022 Playlist downloads retry pages and videos that fail\n\nFixed:\n\u2022 Videos stopping with an error on TV Streams\n\u2022 Loop turning itself off when a new video opens\n\u2022 Lock screen player and Dynamic Island not opening the app when sideloaded\n\u2022 Shorts auto-scroll skipping Shorts\n\u2022 YouTube's top player buttons not working next to YTKACE's\n\u2022 Glass tab bar showing too big and too high\n\u2022 Tab bar staying dark after leaving a Short\n\u2022 DeArrow titles showing in the wrong place\n\u2022 Gray rows in Watch Later with OLED\n\u2022 Community posts with vertical videos removed by Remove Shorts\n\u2022 Default speed not always applied\n\u2022 Captions turning on when a video opens with Always Off\n\u2022 Doubled PiP captions and the Audio Track list on iPad\n\u2022 Captions, dubs and SponsorBlock in YTKACE's own PiP player\n\u2022 Save opening the wrong menu, and the action bar order on iPad\n\u2022 Account rows in Glass Menus, glass sheets in landscape, and settings buttons cut off at the top\n\u2022 Right-to-left fixes in the player, menus and button editor\n\u2022 iPhone Duo: Subscriptions dropping to one column after rotating\n\u2022 Missing translations in the backup menu, Ambient Mode and AirPlay captions\n\nYouTube 21.51.1 requires iOS 17, so there are two IPAs:\n\u2022 `YTKACE_1.3.2_YouTube_21.51.1.ipa` for iOS 17 and newer\n\u2022 `YTKACE_1.3.2_YouTube_iOS16_21.33.6.ipa` for iOS 16",
+      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
+      "size": 147025223
     }
   ],
   "news": []
